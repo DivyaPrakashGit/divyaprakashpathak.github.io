@@ -263,6 +263,13 @@ a {
     transform: translateY(-2px);
 }
 
+.google-play-icon {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+    margin-right: 8px;
+}
+
 .button-primary {
     background: #2563eb;
 

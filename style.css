@@ -230,7 +230,6 @@ a {
     flex-wrap: wrap;
 }
 
-
 /* =========================
    BUTTONS
 ========================= */
@@ -242,7 +241,9 @@ a {
 
     justify-content: center;
 
-    min-height: 48px;
+    width: 220px;
+
+    height: 48px;
 
     padding:
         12px 20px;
@@ -884,6 +885,9 @@ a {
 }
 
 .footer-links a {
+    display: inline-flex;
+    align-items: center;
+
     color: #cbd5e1;
 
     font-size: 0.85rem;
@@ -896,6 +900,11 @@ a {
 }
 
 .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
     padding:
         20px 0;
 
@@ -907,6 +916,18 @@ a {
     color: #64748b;
 
     font-size: 0.78rem;
+}
+
+.footer-google-play {
+    display: inline-flex;
+    align-items: center;
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.footer-google-play:hover {
+    color: #ffffff;
 }
 
 
@@ -993,6 +1014,15 @@ a {
 
     .hero-description {
         font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button {
+        width: 100%;
     }
 
     .phone-frame {

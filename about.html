@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>About HissaPay — Mission, Architecture &amp; Data Trust</title>
+    <meta
+      name="description"
+      content="Learn about HissaPay's mission, offline-first Web PWA and Android architecture, role-based Firestore security, and commitment to clear community finance."
+    />
+    <link rel="icon" type="image/png" href="images/hissapay-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=4" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark" aria-label="HissaPay Home">
+          <img src="images/hissapay-logo.png" alt="HissaPay logo" referrerpolicy="no-referrer" />
+          <span><span class="brand-hissa">Hissa</span><span class="brand-pay">Pay</span></span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="features.html" data-i18n="nav_features">Features</a>
+          <a href="access-guide.html" data-i18n="nav_access">Access Guide</a>
+          <a href="about.html" class="active" data-i18n="nav_about">About</a>
+          <a href="contact.html" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-picker">
+            <span class="lang-picker-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </span>
+            <select class="lang-select" data-lang-select aria-label="Select Application and Website Language"></select>
+          </div>
+          <a href="/" class="btn btn-primary btn-sm header-desktop-cta" data-i18n="cta_open_app">Open Live App</a>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" data-mobile-drawer>
+        <div class="mobile-drawer-links">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <a href="features.html" data-i18n="nav_features">Features</a>
+          <a href="access-guide.html" data-i18n="nav_access">Access Guide</a>
+          <a href="about.html" class="active" data-i18n="nav_about">About</a>
+          <a href="contact.html" data-i18n="nav_contact">Contact</a>
+          <a href="privacy-terms.html" data-i18n="nav_privacy">Privacy &amp; Terms</a>
+        </div>
+        <div class="mobile-drawer-cta">
+          <a href="/" class="btn btn-primary" style="width: 100%" data-i18n="cta_open_app">Open Live App</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <div class="meta-line">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>About HissaPay</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Built for Indian Families, Friends &amp; Societies</span>
+          </div>
+          <h1 data-i18n="about_banner_title">Financial clarity should never require complex accounting software</h1>
+          <p data-i18n="about_banner_lead">
+            HissaPay was created to solve an everyday problem: keeping shared group expenses, household daily logs, housing society maintenance, and cultural festival collections transparent for everyone involved.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="media-split">
+            <div class="media-split-content">
+              <div class="section-kicker-row">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Why We Built HissaPay</span>
+              </div>
+              <h2 class="section-title">One dependable record instead of scattered chat threads</h2>
+              <p class="card-body">
+                Most groups start tracking expenses in notebooks or messaging chats—until a trip ends or a society festival concludes and nobody remembers who paid for what. HissaPay replaces guesswork with structured, auditable ledgers that every member can understand in seconds.
+              </p>
+              <p class="card-body">
+                By supporting 12 Indian languages, native UPI QR settlement, offline usability, and universal access across Android phones, iPhones, iPads, tablets, laptops, and desktops, HissaPay works comfortably for students, families, and senior society treasurers alike.
+              </p>
+            </div>
+            <div class="media-split-img">
+              <img
+                src="images/society-courtyard.jpg"
+                alt="Residential society courtyard at golden hour"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker-row">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <span>Design &amp; Engineering Principles</span>
+            </div>
+            <h2 class="section-title">How HissaPay is built under the hood</h2>
+          </div>
+
+          <div class="bento-grid bento-grid-stretch">
+            <article class="surface-card banner-card bento-span-4">
+              <div class="card-banner card-banner-blue">
+                <div class="icon-box-sm icon-on-banner" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                    <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                    <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                  </svg>
+                </div>
+                <div class="card-banner-title">01. Offline-First &amp; Multi-Device</div>
+              </div>
+              <div class="card-content">
+                <div>
+                  <h3 class="card-title">Works on every screen, even offline</h3>
+                  <p class="card-body">
+                    Record expenses on any Android phone, iPhone, iPad, or desktop computer without waiting for connectivity. Local ledgers persist safely and synchronize to Firebase Firestore when online.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="surface-card banner-card card-theme-emerald bento-span-4">
+              <div class="card-banner card-banner-emerald">
+                <div class="icon-box-sm icon-on-banner" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="11" x="3" y="11" rx="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+                <div class="card-banner-title">02. Strict Role-Based Access</div>
+              </div>
+              <div class="card-content">
+                <div>
+                  <h3 class="card-title">Private data stays private</h3>
+                  <p class="card-body">
+                    Firestore Security Rules enforce strict ownership on personal daily expenses and private UPI/profile sub-documents, while letting authorized group members and verified Portal Leads audit shared ledgers.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="surface-card banner-card card-theme-indigo bento-span-4">
+              <div class="card-banner card-banner-indigo">
+                <div class="icon-box-sm icon-on-banner" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </div>
+                <div class="card-banner-title">03. Clean Exports &amp; Sharing</div>
+              </div>
+              <div class="card-content">
+                <div>
+                  <h3 class="card-title">Print, PDF &amp; WhatsApp native</h3>
+                  <p class="card-body">
+                    Share clear text summaries directly on WhatsApp or print clean PDF settlement audit reports—no complicated spreadsheet parsing required.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band-section">
+        <div class="container">
+          <div class="cta-banner-card">
+            <div style="max-width: 600px">
+              <h2 class="section-title" style="font-size: 28px">Want to onboard your housing society or share feedback?</h2>
+              <p class="section-lead" style="margin-top: 8px">
+                Reach out to our team directly via the Contact Us page or send an email to <strong>expensemateinbox@gmail.com</strong>.
+              </p>
+            </div>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap">
+              <a href="contact.html" class="btn btn-white" data-i18n="cta_contact_us">Contact Us</a>
+              <a href="/" class="btn btn-dark-outline" data-i18n="cta_open_app">Open Live App</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="brand-wordmark">
+              <img src="images/hissapay-logo.png" alt="HissaPay logo" referrerpolicy="no-referrer" />
+              <span><span class="brand-hissa">Hissa</span><span class="brand-pay">Pay</span></span>
+            </a>
+            <p class="footer-brand-desc" data-i18n="footer_desc">
+              Structured expense splitting, daily personal accounting, society maintenance, and cultural program funds—built for everyday clarity on every device.
+            </p>
+            <a href="mailto:expensemateinbox@gmail.com" class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>expensemateinbox@gmail.com</span>
+            </a>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer_pages">Website Pages</div>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+              <li><a href="features.html" data-i18n="nav_features">Features</a></li>
+              <li><a href="access-guide.html" data-i18n="nav_access">Access Guide</a></li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer_support">Support &amp; Legal</div>
+            <ul class="footer-links">
+              <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+              <li><a href="privacy-terms.html" data-i18n="nav_privacy">Privacy &amp; Terms</a></li>
+              <li><a href="privacy-terms.html#account-deletion">Account Deletion</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer_links">Application Links</div>
+            <ul class="footer-links">
+              <li><a href="/" data-i18n="cta_open_app">Open Live App</a></li>
+              <li><a href="/api/download-website-zip" data-i18n="cta_download_zip">Download Static Site (.zip)</a></li>
+              <li><a href="access-guide.html" data-i18n="nav_access">Access Guide</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div data-i18n="footer_copy">© 2026 HissaPay. All rights reserved.</div>
+          <div data-i18n="footer_modules">Shared Expenses · Daily Expenses · Society Maintenance · Society Programs</div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="i18n.js?v=4"></script>
+    <script src="site.js?v=4"></script>
+  </body>
+</html>
